@@ -1,0 +1,7 @@
+[
+  { "id": 1, "nombre": "Libro 1", "precio": 35000 },
+  { "id": 2, "nombre": "Libro 2", "precio": 2000 },
+  { "id": 3, "nombre": "Libro 3", "precio": 1200 },
+  { "id": 4, "nombre": "Libro 4", "precio": 1800 },
+  { "id": 5, "nombre": "computadora asus", "precio": 2200 }
+]

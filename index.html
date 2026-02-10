@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecommerce - Proyecto Final</title>
+ <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <h1>Ecommerce - Carrito de Compras</h1>
+
+  <!-- Productos -->
+  <section>
+    <h2>Productos</h2>
+    <div id="productosContainer" class="productos"></div>
+  </section>
+
+  <!-- Carrito -->
+  <section>
+    <h2>Carrito</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Precio</th>
+          <th>Subtotal</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="carritoLista"></tbody>
+    </table>
+
+    <h3>Total: $<span id="total">0</span></h3>
+
+    <button id="comprarBtn">Finalizar compra</button>
+    <button id="vaciarCarrito">Vaciar carrito</button>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>

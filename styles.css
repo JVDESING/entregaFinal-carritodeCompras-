@@ -1,0 +1,168 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  padding: 30px;
+}
+
+/*  TITULOS */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+/*   PRODUCTOS */
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.producto {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.producto h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.producto p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.producto button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f46e5;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.producto button:hover {
+  background-color: #4338ca;
+}
+
+/*  CARRITO */
+table {
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+thead {
+  background-color: #4f46e5;
+  color: #fff;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+td button {
+  padding: 5px 10px;
+  margin: 0 3px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+td button:nth-child(1) {
+  background-color: #22c55e;
+  color: #fff;
+}
+
+td button:nth-child(2) {
+  background-color: #facc15;
+}
+
+td button:nth-child(3) {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+/*  TOTAL Y BOTONES */
+h3 {
+  margin: 20px 0;
+  text-align: right;
+}
+
+#vaciarCarrito,
+#comprarBtn {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+#vaciarCarrito {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+#comprarBtn {
+  background-color: #22c55e;
+  color: #fff;
+}
+
+#vaciarCarrito:hover {
+  background-color: #dc2626;
+}
+
+#comprarBtn:hover {
+  background-color: #16a34a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  td button {
+    padding: 4px 8px;
+  }
+}
